@@ -1,0 +1,8 @@
+.DS_Store
+*.apk
+*.idsig
+*.keystore
+*.jks
+build/
+out/
+provision.json
